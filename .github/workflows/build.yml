@@ -1,0 +1,46 @@
+# Rebuilds the dataset and the KPI reference whenever the code changes,
+# so the CSVs and reports/kpi_reference.md always match the code.
+name: Build data and KPI reference
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/generate_data.py"
+      - "sql/**"
+      - "scripts/**"
+      - "requirements.txt"
+      - ".github/workflows/build.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install packages
+        run: pip install -r requirements.txt
+
+      - name: Generate the star-schema CSVs
+        run: python data/generate_data.py
+
+      - name: Calculate the KPI reference
+        run: python scripts/kpi_reference.py
+
+      - name: Save results to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/*.csv reports/kpi_reference.md
+          git diff --cached --quiet || git commit -m "Update data and KPI reference"
+          git push
