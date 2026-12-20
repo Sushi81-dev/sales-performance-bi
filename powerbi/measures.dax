@@ -1,0 +1,151 @@
+// =====================================================================
+// DAX measures for the Sales Performance report
+// Create a table called "_Measures" (Enter data > empty table) and add
+// each measure to it. Folder names are shown in [brackets] in comments.
+// The financial year runs April-March, so year-to-date uses "31/3".
+// =====================================================================
+
+// ---------- [Sales] ----------
+
+Net Sales =
+SUM ( fact_sales[net_sales] )
+
+Gross Sales =
+SUM ( fact_sales[gross_amount] )
+
+Discount % =
+DIVIDE ( SUM ( fact_sales[discount_amount] ), [Gross Sales] )
+
+Gross Margin =
+[Net Sales] - SUM ( fact_sales[cost_amount] )
+
+Gross Margin % =
+DIVIDE ( [Gross Margin], [Net Sales] )
+
+Units =
+SUM ( fact_sales[quantity] )
+
+Invoices =
+CALCULATE (
+    DISTINCTCOUNT ( fact_sales[invoice_no] ),
+    fact_sales[doc_type] = "Invoice"
+)
+
+Avg Invoice Value =
+DIVIDE (
+    CALCULATE ( [Net Sales], fact_sales[doc_type] = "Invoice" ),
+    [Invoices]
+)
+
+Returns % =
+DIVIDE (
+    - CALCULATE ( [Net Sales], fact_sales[doc_type] = "Credit Note" ),
+    CALCULATE ( [Net Sales], fact_sales[doc_type] = "Invoice" )
+)
+
+// ---------- [Time intelligence] ----------
+
+Net Sales FYTD =
+TOTALYTD ( [Net Sales], dim_date[date], "31/3" )
+
+Net Sales PY =
+CALCULATE ( [Net Sales], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+
+Net Sales FYTD PY =
+CALCULATE ( [Net Sales FYTD], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+
+// Compares the same months only, so the current partial year is fair
+YoY Growth % =
+VAR LastSalesDate = MAXX ( ALL ( fact_sales ), RELATED ( dim_date[date] ) )
+VAR Current = CALCULATE ( [Net Sales], KEEPFILTERS ( dim_date[date] <= LastSalesDate ) )
+VAR Previous =
+    CALCULATE (
+        [Net Sales],
+        SAMEPERIODLASTYEAR ( dim_date[date] ),
+        KEEPFILTERS ( dim_date[date] <= EDATE ( LastSalesDate, -12 ) )
+    )
+RETURN
+    DIVIDE ( Current - Previous, Previous )
+
+Net Sales 3M Rolling =
+CALCULATE (
+    [Net Sales],
+    DATESINPERIOD ( dim_date[date], MAX ( dim_date[date] ), -3, MONTH )
+)
+
+// ---------- [Targets] ----------
+
+// Targets exist to March 2026; only count months that already have sales
+Target =
+VAR LastSalesDate = MAXX ( ALL ( fact_sales ), RELATED ( dim_date[date] ) )
+RETURN
+    CALCULATE (
+        SUM ( fact_targets[target_net_sales] ),
+        KEEPFILTERS ( dim_date[date] <= LastSalesDate )
+    )
+
+Target Attainment % =
+DIVIDE ( [Net Sales], [Target] )
+
+Gap to Target =
+[Net Sales] - [Target]
+
+Reps on Target =
+COUNTROWS (
+    FILTER (
+        VALUES ( dim_sales_rep[rep_key] ),
+        [Target] > 0 && [Target Attainment %] >= 1
+    )
+)
+
+Attainment Colour =
+// use in conditional formatting: Format > Field value
+SWITCH (
+    TRUE (),
+    ISBLANK ( [Target Attainment %] ), BLANK (),
+    [Target Attainment %] >= 1.00, "#D9668F",      // rose: on target
+    [Target Attainment %] >= 0.90, "#F7D774",      // yellow: close
+    "#F8C8A0"                                       // peach: behind
+)
+
+// ---------- [Customers & mix] ----------
+
+Active Customers =
+CALCULATE (
+    DISTINCTCOUNT ( fact_sales[customer_key] ),
+    fact_sales[doc_type] = "Invoice"
+)
+
+Share of Net Sales =
+DIVIDE ( [Net Sales], CALCULATE ( [Net Sales], ALLSELECTED () ) )
+
+Customer Rank =
+RANKX ( ALLSELECTED ( dim_customer[customer_name] ), [Net Sales], , DESC, DENSE )
+
+// Running share of sales across customers sorted from largest to smallest
+Customer Cumulative Share =
+VAR CurrentSales = [Net Sales]
+VAR Cumulative =
+    SUMX (
+        FILTER (
+            ALLSELECTED ( dim_customer[customer_name] ),
+            [Net Sales] >= CurrentSales
+        ),
+        [Net Sales]
+    )
+RETURN
+    DIVIDE ( Cumulative, CALCULATE ( [Net Sales], ALLSELECTED ( dim_customer[customer_name] ) ) )
+
+Quarter-End Share =
+DIVIDE (
+    CALCULATE ( [Net Sales], dim_date[is_quarter_end_push] = 1 ),
+    [Net Sales]
+)
+
+// ---------- [Display] ----------
+
+Net Sales (Cr) =
+FORMAT ( [Net Sales] / 1e7, "₹#,0.0" ) & " Cr"
+
+Title - Selected FY =
+"Sales performance · " & SELECTEDVALUE ( dim_date[fiscal_year], "All years" )

@@ -1,0 +1,43 @@
+{
+  "name": "Pastel Sales",
+  "dataColors": ["#D9668F", "#F7D774", "#F4A6C1", "#F8C8A0", "#CDB4DB", "#B8E0D2", "#E8A0BF", "#FBE7A1"],
+  "foreground": "#3A2E39",
+  "foregroundNeutralSecondary": "#7A6873",
+  "foregroundNeutralTertiary": "#B9AAB2",
+  "background": "#FFFFFF",
+  "backgroundLight": "#FFF8EC",
+  "backgroundNeutral": "#FDEFF4",
+  "tableAccent": "#D9668F",
+  "good": "#D9668F",
+  "neutral": "#F7D774",
+  "bad": "#F8C8A0",
+  "maximum": "#D9668F",
+  "center": "#F7D774",
+  "minimum": "#FFF8EC",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#3A2E39" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#3A2E39" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#3A2E39" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#D9668F" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#F3D9E2" } }, "radius": 10 }],
+        "dropShadow": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFF8EC" } }, "transparency": 0 }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#D9668F" } } }],
+        "categoryLabels": [{ "color": { "solid": { "color": "#7A6873" } } }]
+      }
+    }
+  }
+}
