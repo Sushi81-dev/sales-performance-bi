@@ -1,0 +1,53 @@
+product_key,product_line,model,list_price,unit_cost
+SKU-101,Televisions,"32"" HD Classic",13990,10542
+SKU-102,Televisions,"32"" HD Pro",16490,12673
+SKU-103,Televisions,"43"" FHD Classic",28990,20878
+SKU-104,Televisions,"43"" FHD Pro",34490,27044
+SKU-105,Televisions,"43"" 4K Classic",44490,33370
+SKU-106,Televisions,"43"" 4K Pro",52490,40005
+SKU-107,Televisions,"55"" 4K Classic",59490,45528
+SKU-108,Televisions,"55"" 4K Pro",70490,52444
+SKU-109,Televisions,"65"" 4K QLED Classic",74990,59037
+SKU-110,Televisions,"65"" 4K QLED Pro",88490,68559
+SKU-111,Air Conditioners,1 Ton 3-Star Classic,29990,21944
+SKU-112,Air Conditioners,1 Ton 3-Star Pro,35490,24980
+SKU-113,Air Conditioners,1.5 Ton 3-Star Classic,37490,27317
+SKU-114,Air Conditioners,1.5 Ton 3-Star Pro,44490,31879
+SKU-115,Air Conditioners,1.5 Ton 5-Star Classic,45490,34479
+SKU-116,Air Conditioners,1.5 Ton 5-Star Pro,53490,40041
+SKU-117,Air Conditioners,2 Ton 3-Star Classic,52990,37912
+SKU-118,Air Conditioners,2 Ton 3-Star Pro,62490,46206
+SKU-119,Refrigerators,190L Single Door Classic,14990,10956
+SKU-120,Refrigerators,190L Single Door Pro,17490,12575
+SKU-121,Refrigerators,260L Double Door Classic,33490,25555
+SKU-122,Refrigerators,260L Double Door Pro,39490,29539
+SKU-123,Refrigerators,340L Double Door Classic,51490,37660
+SKU-124,Refrigerators,340L Double Door Pro,60990,45937
+SKU-125,Refrigerators,580L Side-by-Side Classic,69990,51838
+SKU-126,Refrigerators,580L Side-by-Side Pro,82490,60270
+SKU-127,Washing Machines,7kg Semi-Auto Classic,11990,8752
+SKU-128,Washing Machines,7kg Semi-Auto Pro,13990,10129
+SKU-129,Washing Machines,7kg Top Load Classic,20990,15099
+SKU-130,Washing Machines,7kg Top Load Pro,24990,17494
+SKU-131,Washing Machines,8kg Front Load Classic,29990,20882
+SKU-132,Washing Machines,8kg Front Load Pro,35490,25762
+SKU-133,Washing Machines,9kg Front Load Classic,38990,28556
+SKU-134,Washing Machines,9kg Front Load Pro,45990,32499
+SKU-135,Kitchen Appliances,Microwave 25L Classic,2490,1574
+SKU-136,Kitchen Appliances,Microwave 25L Pro,2990,1902
+SKU-137,Kitchen Appliances,Mixer Grinder Classic,5990,3915
+SKU-138,Kitchen Appliances,Mixer Grinder Pro,6990,4405
+SKU-139,Kitchen Appliances,Air Fryer Classic,8990,5635
+SKU-140,Kitchen Appliances,Air Fryer Pro,10990,7327
+SKU-141,Kitchen Appliances,Induction Cooktop Classic,12490,7802
+SKU-142,Kitchen Appliances,Induction Cooktop Pro,14990,9609
+SKU-143,Kitchen Appliances,Water Purifier Classic,15990,10411
+SKU-144,Kitchen Appliances,Water Purifier Pro,18990,12602
+SKU-145,Audio,Soundbar 2.1 Classic,1990,1204
+SKU-146,Audio,Soundbar 2.1 Pro,2490,1496
+SKU-147,Audio,Soundbar 5.1 Classic,9490,5747
+SKU-148,Audio,Soundbar 5.1 Pro,11490,7101
+SKU-149,Audio,Party Speaker Classic,17490,10807
+SKU-150,Audio,Party Speaker Pro,20490,12077
+SKU-151,Audio,TWS Earbuds Classic,24990,14976
+SKU-152,Audio,TWS Earbuds Pro,29490,17568

@@ -1,0 +1,562 @@
+customer_key,customer_name,channel,territory_key,credit_days
+CU0001,"Classic Builders, Delhi",Institutional,T01,15
+CU0002,"Balaji Agencies, Delhi",General Trade,T01,30
+CU0003,"Star & Sons, Delhi",General Trade,T01,45
+CU0004,"Classic Home Appliances, Delhi",General Trade,T01,45
+CU0005,"Om Builders, Delhi",Institutional,T01,0
+CU0006,"Sai Agencies, Delhi",General Trade,T01,0
+CU0007,"Ganesh Home Appliances, Delhi",General Trade,T01,15
+CU0008,"Sagar Home Appliances, Delhi",General Trade,T01,0
+CU0009,"Sunrise Hospitals Trust, Delhi",Institutional,T01,30
+CU0010,"City & Sons, Delhi",General Trade,T01,45
+CU0011,"Sai Hospitals Trust, Delhi",Institutional,T01,60
+CU0012,"Shree Hotels Ltd, Delhi",Institutional,T01,30
+CU0013,"New Electricals, Delhi",General Trade,T01,30
+CU0014,"Royal Online Retail Pvt Ltd, Delhi",E-commerce,T01,0
+CU0015,"Laxmi Digital World, Delhi",Modern Trade,T01,15
+CU0016,"City Home Appliances, Delhi",General Trade,T01,45
+CU0017,"Sagar eStore LLP, Delhi",E-commerce,T01,0
+CU0018,"Balaji Traders, Delhi",General Trade,T01,30
+CU0019,"Star Electricals, Delhi",General Trade,T01,45
+CU0020,"Apex & Sons, Delhi",General Trade,T01,30
+CU0021,"Sunrise Electronics Hub, Delhi",Modern Trade,T01,60
+CU0022,"Royal Enterprises, Delhi",General Trade,T01,30
+CU0023,"Galaxy & Sons, Delhi",General Trade,T01,15
+CU0024,"Royal Electricals, Delhi",General Trade,T01,0
+CU0025,"Classic Digital World, Delhi",Modern Trade,T01,0
+CU0026,"Shree Traders, Delhi",General Trade,T01,0
+CU0027,"Unity Online Retail Pvt Ltd, Delhi",E-commerce,T01,60
+CU0028,"Annapurna eStore LLP, Delhi",E-commerce,T01,30
+CU0029,"Shree Mega Store, Lucknow",Modern Trade,T02,45
+CU0030,"Sagar Home Appliances, Lucknow",General Trade,T02,45
+CU0031,"Krishna & Sons, Lucknow",General Trade,T02,45
+CU0032,"Annapurna Traders, Lucknow",General Trade,T02,45
+CU0033,"Krishna Enterprises, Lucknow",General Trade,T02,0
+CU0034,"Metro Electricals, Lucknow",General Trade,T02,30
+CU0035,"Balaji & Sons, Lucknow",General Trade,T02,15
+CU0036,"Metro Agencies, Lucknow",General Trade,T02,45
+CU0037,"Galaxy Enterprises, Lucknow",General Trade,T02,30
+CU0038,"Apex Traders, Lucknow",General Trade,T02,30
+CU0039,"Annapurna Retail, Lucknow",Modern Trade,T02,30
+CU0040,"Unity Electricals, Lucknow",General Trade,T02,30
+CU0041,"Annapurna Home Appliances, Lucknow",General Trade,T02,45
+CU0042,"Shree Traders, Lucknow",General Trade,T02,15
+CU0043,"Laxmi Enterprises, Lucknow",General Trade,T02,30
+CU0044,"Galaxy Traders, Lucknow",General Trade,T02,45
+CU0045,"Galaxy Electricals, Lucknow",General Trade,T02,30
+CU0046,"Sagar Online Retail Pvt Ltd, Lucknow",E-commerce,T02,30
+CU0047,"New Builders, Lucknow",Institutional,T02,30
+CU0048,"Shree & Sons, Lucknow",General Trade,T02,30
+CU0049,"Classic Facilities Pvt Ltd, Lucknow",Institutional,T02,60
+CU0050,"Sunrise & Sons, Lucknow",General Trade,T02,15
+CU0051,"Unity & Sons, Lucknow",General Trade,T02,15
+CU0052,"Ganesh Agencies, Lucknow",General Trade,T02,30
+CU0053,"Ganesh Hospitals Trust, Lucknow",Institutional,T02,15
+CU0054,"Classic Electricals, Lucknow",General Trade,T02,15
+CU0055,"Sagar eStore LLP, Lucknow",E-commerce,T02,30
+CU0056,"Kaveri Agencies, Lucknow",General Trade,T02,15
+CU0057,"Royal Digital World, Lucknow",Modern Trade,T02,15
+CU0058,"Galaxy Hospitals Trust, Lucknow",Institutional,T02,15
+CU0059,"Ganga Facilities Pvt Ltd, Lucknow",Institutional,T02,45
+CU0060,"Sunrise Infra Projects, Lucknow",Institutional,T02,0
+CU0061,"Star & Sons, Lucknow",General Trade,T02,15
+CU0062,"Galaxy Agencies, Ludhiana",General Trade,T03,30
+CU0063,"Krishna & Sons, Ludhiana",General Trade,T03,30
+CU0064,"Sai Agencies, Ludhiana",General Trade,T03,45
+CU0065,"New Hospitals Trust, Ludhiana",Institutional,T03,15
+CU0066,"Royal Digital World, Ludhiana",Modern Trade,T03,45
+CU0067,"Kaveri & Sons, Ludhiana",General Trade,T03,15
+CU0068,"Balaji Home Appliances, Ludhiana",General Trade,T03,15
+CU0069,"Galaxy & Sons, Ludhiana",General Trade,T03,30
+CU0070,"Sai & Sons, Ludhiana",General Trade,T03,45
+CU0071,"Ganesh Digital World, Ludhiana",Modern Trade,T03,60
+CU0072,"City Traders, Ludhiana",General Trade,T03,45
+CU0073,"New Traders, Ludhiana",General Trade,T03,15
+CU0074,"Royal Traders, Ludhiana",General Trade,T03,15
+CU0075,"Royal Electricals, Ludhiana",General Trade,T03,45
+CU0076,"Laxmi & Sons, Ludhiana",General Trade,T03,30
+CU0077,"Apex & Sons, Ludhiana",General Trade,T03,45
+CU0078,"Laxmi Agencies, Ludhiana",General Trade,T03,30
+CU0079,"Om Home Appliances, Ludhiana",General Trade,T03,30
+CU0080,"Sunrise Hospitals Trust, Ludhiana",Institutional,T03,30
+CU0081,"Sagar Enterprises, Ludhiana",General Trade,T03,30
+CU0082,"Star Electricals, Ludhiana",General Trade,T03,0
+CU0083,"Prime eStore LLP, Ludhiana",E-commerce,T03,30
+CU0084,"Krishna Facilities Pvt Ltd, Ludhiana",Institutional,T03,30
+CU0085,"Ganesh & Sons, Ludhiana",General Trade,T03,30
+CU0086,"Ganga Infra Projects, Ludhiana",Institutional,T03,60
+CU0087,"Annapurna Agencies, Ludhiana",General Trade,T03,15
+CU0088,"Kaveri Agencies, Ludhiana",General Trade,T03,0
+CU0089,"Metro & Sons, Ludhiana",General Trade,T03,15
+CU0090,"City Electricals, Ludhiana",General Trade,T03,30
+CU0091,"Sunrise Home Appliances, Ludhiana",General Trade,T03,30
+CU0092,"Classic Enterprises, Jaipur",General Trade,T04,30
+CU0093,"Kaveri Electricals, Jaipur",General Trade,T04,15
+CU0094,"Sagar Agencies, Jaipur",General Trade,T04,30
+CU0095,"Ganesh Electricals, Jaipur",General Trade,T04,30
+CU0096,"New Home Appliances, Jaipur",General Trade,T04,30
+CU0097,"Metro Enterprises, Jaipur",General Trade,T04,30
+CU0098,"Star Agencies, Jaipur",General Trade,T04,15
+CU0099,"Annapurna Agencies, Jaipur",General Trade,T04,15
+CU0100,"Royal Enterprises, Jaipur",General Trade,T04,15
+CU0101,"Royal & Sons, Jaipur",General Trade,T04,45
+CU0102,"Star Electricals, Jaipur",General Trade,T04,45
+CU0103,"Royal Mega Store, Jaipur",Modern Trade,T04,0
+CU0104,"Ganga Enterprises, Jaipur",General Trade,T04,30
+CU0105,"Shree Agencies, Jaipur",General Trade,T04,15
+CU0106,"Royal Electricals, Jaipur",General Trade,T04,30
+CU0107,"Metro Traders, Jaipur",General Trade,T04,45
+CU0108,"Royal Home Appliances, Jaipur",General Trade,T04,30
+CU0109,"Royal Traders, Jaipur",General Trade,T04,45
+CU0110,"Ganesh Traders, Jaipur",General Trade,T04,30
+CU0111,"Kaveri eStore LLP, Jaipur",E-commerce,T04,0
+CU0112,"Apex Electricals, Jaipur",General Trade,T04,60
+CU0113,"Unity Traders, Jaipur",General Trade,T04,15
+CU0114,"New Agencies, Jaipur",General Trade,T04,30
+CU0115,"Prime Electricals, Jaipur",General Trade,T04,30
+CU0116,"Sagar & Sons, Jaipur",General Trade,T04,30
+CU0117,"Krishna Traders, Jaipur",General Trade,T04,0
+CU0118,"Sunrise Hospitals Trust, Jaipur",Institutional,T04,30
+CU0119,"Shree Retail, Jaipur",Modern Trade,T04,15
+CU0120,"Laxmi Hospitals Trust, Jaipur",Institutional,T04,60
+CU0121,"Galaxy Enterprises, Jaipur",General Trade,T04,30
+CU0122,"Annapurna Home Appliances, Gurugram",General Trade,T05,30
+CU0123,"Laxmi Mega Store, Gurugram",Modern Trade,T05,45
+CU0124,"New Home Appliances, Gurugram",General Trade,T05,45
+CU0125,"Kaveri Home Appliances, Gurugram",General Trade,T05,60
+CU0126,"Classic Electricals, Gurugram",General Trade,T05,45
+CU0127,"New Electricals, Gurugram",General Trade,T05,45
+CU0128,"Balaji Agencies, Gurugram",General Trade,T05,60
+CU0129,"Ganesh Traders, Gurugram",General Trade,T05,30
+CU0130,"Ganesh Home Appliances, Gurugram",General Trade,T05,30
+CU0131,"Apex Traders, Gurugram",General Trade,T05,30
+CU0132,"Om Agencies, Gurugram",General Trade,T05,30
+CU0133,"Metro Retail, Gurugram",Modern Trade,T05,0
+CU0134,"Star Electricals, Gurugram",General Trade,T05,45
+CU0135,"City eStore LLP, Gurugram",E-commerce,T05,30
+CU0136,"Sai Enterprises, Gurugram",General Trade,T05,60
+CU0137,"New & Sons, Gurugram",General Trade,T05,30
+CU0138,"Apex Online Retail Pvt Ltd, Gurugram",E-commerce,T05,30
+CU0139,"Metro Agencies, Gurugram",General Trade,T05,30
+CU0140,"Galaxy Mega Store, Gurugram",Modern Trade,T05,45
+CU0141,"Royal & Sons, Gurugram",General Trade,T05,0
+CU0142,"Apex Infra Projects, Gurugram",Institutional,T05,45
+CU0143,"Krishna & Sons, Gurugram",General Trade,T05,15
+CU0144,"Galaxy Electricals, Gurugram",General Trade,T05,30
+CU0145,"Prime & Sons, Gurugram",General Trade,T05,30
+CU0146,"Balaji Electricals, Gurugram",General Trade,T05,15
+CU0147,"Classic Home Appliances, Gurugram",General Trade,T05,30
+CU0148,"Sunrise Builders, Gurugram",Institutional,T05,30
+CU0149,"Sai Electricals, Gurugram",General Trade,T05,30
+CU0150,"Royal Mega Store, Gurugram",Modern Trade,T05,45
+CU0151,"New Agencies, Gurugram",General Trade,T05,30
+CU0152,"Galaxy Enterprises, Gurugram",General Trade,T05,60
+CU0153,"Prime Electronics Hub, Gurugram",Modern Trade,T05,45
+CU0154,"Om & Sons, Gurugram",General Trade,T05,0
+CU0155,"Shree Electricals, Gurugram",General Trade,T05,15
+CU0156,"Sai Hospitals Trust, Gurugram",Institutional,T05,30
+CU0157,"Balaji Enterprises, Gurugram",General Trade,T05,0
+CU0158,"Ganesh Mega Store, Gurugram",Modern Trade,T05,45
+CU0159,"City Home Appliances, Gurugram",General Trade,T05,45
+CU0160,"Apex Electricals, Mumbai",General Trade,T06,60
+CU0161,"Ganga Home Appliances, Mumbai",General Trade,T06,30
+CU0162,"Laxmi Home Appliances, Mumbai",General Trade,T06,30
+CU0163,"Annapurna & Sons, Mumbai",General Trade,T06,15
+CU0164,"Krishna Hotels Ltd, Mumbai",Institutional,T06,45
+CU0165,"Krishna Home Appliances, Mumbai",General Trade,T06,45
+CU0166,"Classic Electricals, Mumbai",General Trade,T06,30
+CU0167,"Sunrise Agencies, Mumbai",General Trade,T06,45
+CU0168,"Apex Agencies, Mumbai",General Trade,T06,60
+CU0169,"Sai Traders, Mumbai",General Trade,T06,15
+CU0170,"Ganesh Traders, Mumbai",General Trade,T06,30
+CU0171,"New Builders, Mumbai",Institutional,T06,15
+CU0172,"Star Hospitals Trust, Mumbai",Institutional,T06,15
+CU0173,"Classic Agencies, Mumbai",General Trade,T06,30
+CU0174,"Classic Traders, Mumbai",General Trade,T06,30
+CU0175,"Unity Enterprises, Mumbai",General Trade,T06,0
+CU0176,"Krishna eStore LLP, Mumbai",E-commerce,T06,30
+CU0177,"Galaxy Online Retail Pvt Ltd, Mumbai",E-commerce,T06,45
+CU0178,"Annapurna Electricals, Mumbai",General Trade,T06,30
+CU0179,"City & Sons, Mumbai",General Trade,T06,15
+CU0180,"Royal Facilities Pvt Ltd, Mumbai",Institutional,T06,30
+CU0181,"Royal Electronics Hub, Mumbai",Modern Trade,T06,30
+CU0182,"Balaji Traders, Mumbai",General Trade,T06,45
+CU0183,"Ganga Agencies, Mumbai",General Trade,T06,60
+CU0184,"Galaxy eStore LLP, Mumbai",E-commerce,T06,30
+CU0185,"Galaxy Infra Projects, Mumbai",Institutional,T06,60
+CU0186,"Shree Enterprises, Mumbai",General Trade,T06,45
+CU0187,"Om Traders, Mumbai",General Trade,T06,45
+CU0188,"Om Hospitals Trust, Mumbai",Institutional,T06,30
+CU0189,"Star Mega Store, Mumbai",Modern Trade,T06,30
+CU0190,"Metro Hotels Ltd, Mumbai",Institutional,T06,30
+CU0191,"Sunrise Hotels Ltd, Mumbai",Institutional,T06,30
+CU0192,"Star eStore LLP, Mumbai",E-commerce,T06,30
+CU0193,"New Enterprises, Mumbai",General Trade,T06,15
+CU0194,"Star Traders, Mumbai",General Trade,T06,30
+CU0195,"Star Home Appliances, Mumbai",General Trade,T06,15
+CU0196,"Classic Traders, Pune",General Trade,T07,15
+CU0197,"Unity eStore LLP, Pune",E-commerce,T07,30
+CU0198,"Balaji Traders, Pune",General Trade,T07,45
+CU0199,"Annapurna Hospitals Trust, Pune",Institutional,T07,30
+CU0200,"Laxmi Enterprises, Pune",General Trade,T07,60
+CU0201,"Star Infra Projects, Pune",Institutional,T07,15
+CU0202,"City Hospitals Trust, Pune",Institutional,T07,30
+CU0203,"Unity Electricals, Pune",General Trade,T07,15
+CU0204,"Galaxy Enterprises, Pune",General Trade,T07,0
+CU0205,"Laxmi Facilities Pvt Ltd, Pune",Institutional,T07,0
+CU0206,"Ganesh Electricals, Pune",General Trade,T07,0
+CU0207,"Kaveri Home Appliances, Pune",General Trade,T07,30
+CU0208,"Krishna eStore LLP, Pune",E-commerce,T07,45
+CU0209,"Royal Enterprises, Pune",General Trade,T07,15
+CU0210,"Apex Electricals, Pune",General Trade,T07,30
+CU0211,"Classic Builders, Pune",Institutional,T07,15
+CU0212,"Kaveri Enterprises, Pune",General Trade,T07,15
+CU0213,"Royal Agencies, Pune",General Trade,T07,30
+CU0214,"Classic Online Retail Pvt Ltd, Pune",E-commerce,T07,30
+CU0215,"City Infra Projects, Pune",Institutional,T07,15
+CU0216,"Sunrise Home Appliances, Pune",General Trade,T07,45
+CU0217,"New Home Appliances, Pune",General Trade,T07,30
+CU0218,"Metro Traders, Pune",General Trade,T07,30
+CU0219,"Star Electricals, Pune",General Trade,T07,30
+CU0220,"Apex eStore LLP, Pune",E-commerce,T07,30
+CU0221,"Metro Digital World, Pune",Modern Trade,T07,0
+CU0222,"Metro Electricals, Pune",General Trade,T07,45
+CU0223,"Galaxy Electricals, Pune",General Trade,T07,30
+CU0224,"Sunrise & Sons, Pune",General Trade,T07,30
+CU0225,"Classic & Sons, Pune",General Trade,T07,15
+CU0226,"Krishna Agencies, Pune",General Trade,T07,60
+CU0227,"Om & Sons, Pune",General Trade,T07,30
+CU0228,"Sagar Home Appliances, Ahmedabad",General Trade,T08,30
+CU0229,"Star Home Appliances, Ahmedabad",General Trade,T08,30
+CU0230,"Prime Electricals, Ahmedabad",General Trade,T08,45
+CU0231,"New Agencies, Ahmedabad",General Trade,T08,30
+CU0232,"Unity Electricals, Ahmedabad",General Trade,T08,0
+CU0233,"Sunrise Traders, Ahmedabad",General Trade,T08,15
+CU0234,"Om & Sons, Ahmedabad",General Trade,T08,15
+CU0235,"Sagar Enterprises, Ahmedabad",General Trade,T08,15
+CU0236,"City & Sons, Ahmedabad",General Trade,T08,30
+CU0237,"Annapurna eStore LLP, Ahmedabad",E-commerce,T08,30
+CU0238,"Sai & Sons, Ahmedabad",General Trade,T08,0
+CU0239,"Sai Enterprises, Ahmedabad",General Trade,T08,30
+CU0240,"Balaji & Sons, Ahmedabad",General Trade,T08,30
+CU0241,"Laxmi & Sons, Ahmedabad",General Trade,T08,30
+CU0242,"Ganesh & Sons, Ahmedabad",General Trade,T08,45
+CU0243,"Sunrise Agencies, Ahmedabad",General Trade,T08,45
+CU0244,"Sai Agencies, Ahmedabad",General Trade,T08,0
+CU0245,"Kaveri Electricals, Ahmedabad",General Trade,T08,30
+CU0246,"Ganga Traders, Ahmedabad",General Trade,T08,30
+CU0247,"Om Hotels Ltd, Ahmedabad",Institutional,T08,30
+CU0248,"Classic Agencies, Ahmedabad",General Trade,T08,60
+CU0249,"Royal & Sons, Ahmedabad",General Trade,T08,30
+CU0250,"Galaxy Traders, Ahmedabad",General Trade,T08,0
+CU0251,"Ganesh Builders, Ahmedabad",Institutional,T08,30
+CU0252,"Unity Hotels Ltd, Ahmedabad",Institutional,T08,60
+CU0253,"Ganga Enterprises, Ahmedabad",General Trade,T08,30
+CU0254,"Ganga Infra Projects, Ahmedabad",Institutional,T08,30
+CU0255,"Apex Electricals, Ahmedabad",General Trade,T08,60
+CU0256,"Krishna Enterprises, Ahmedabad",General Trade,T08,45
+CU0257,"Classic & Sons, Indore",General Trade,T09,60
+CU0258,"Laxmi Electronics Hub, Indore",Modern Trade,T09,45
+CU0259,"Sai Traders, Indore",General Trade,T09,60
+CU0260,"Krishna Traders, Indore",General Trade,T09,30
+CU0261,"Krishna Enterprises, Indore",General Trade,T09,45
+CU0262,"Sunrise Enterprises, Indore",General Trade,T09,30
+CU0263,"Annapurna Facilities Pvt Ltd, Indore",Institutional,T09,45
+CU0264,"Prime Enterprises, Indore",General Trade,T09,30
+CU0265,"Royal Online Retail Pvt Ltd, Indore",E-commerce,T09,30
+CU0266,"Laxmi Hotels Ltd, Indore",Institutional,T09,15
+CU0267,"Ganesh Electricals, Indore",General Trade,T09,15
+CU0268,"Balaji Agencies, Indore",General Trade,T09,15
+CU0269,"Balaji Traders, Indore",General Trade,T09,15
+CU0270,"Royal Digital World, Indore",Modern Trade,T09,15
+CU0271,"Classic Agencies, Indore",General Trade,T09,30
+CU0272,"Prime Home Appliances, Indore",General Trade,T09,45
+CU0273,"Ganga & Sons, Indore",General Trade,T09,30
+CU0274,"Metro Facilities Pvt Ltd, Indore",Institutional,T09,30
+CU0275,"Balaji Enterprises, Indore",General Trade,T09,30
+CU0276,"Laxmi Electricals, Indore",General Trade,T09,60
+CU0277,"City Traders, Indore",General Trade,T09,15
+CU0278,"New Enterprises, Indore",General Trade,T09,15
+CU0279,"Apex Electricals, Indore",General Trade,T09,30
+CU0280,"Unity Hotels Ltd, Indore",Institutional,T09,0
+CU0281,"Kaveri Home Appliances, Indore",General Trade,T09,60
+CU0282,"Ganga Builders, Indore",Institutional,T09,15
+CU0283,"Annapurna Enterprises, Indore",General Trade,T09,30
+CU0284,"New Home Appliances, Panaji",General Trade,T10,30
+CU0285,"Star & Sons, Panaji",General Trade,T10,45
+CU0286,"Apex Enterprises, Panaji",General Trade,T10,0
+CU0287,"Unity Electronics Hub, Panaji",Modern Trade,T10,45
+CU0288,"Royal Agencies, Panaji",General Trade,T10,15
+CU0289,"Galaxy Infra Projects, Panaji",Institutional,T10,60
+CU0290,"Om Enterprises, Panaji",General Trade,T10,60
+CU0291,"Om & Sons, Panaji",General Trade,T10,0
+CU0292,"Sunrise Home Appliances, Panaji",General Trade,T10,30
+CU0293,"Metro Traders, Panaji",General Trade,T10,45
+CU0294,"Sai Agencies, Panaji",General Trade,T10,15
+CU0295,"Ganga Electricals, Panaji",General Trade,T10,15
+CU0296,"Om eStore LLP, Panaji",E-commerce,T10,45
+CU0297,"Sunrise Digital World, Panaji",Modern Trade,T10,30
+CU0298,"City Enterprises, Panaji",General Trade,T10,45
+CU0299,"Metro eStore LLP, Panaji",E-commerce,T10,30
+CU0300,"Krishna Traders, Panaji",General Trade,T10,0
+CU0301,"Prime Home Appliances, Panaji",General Trade,T10,15
+CU0302,"Classic Electricals, Panaji",General Trade,T10,0
+CU0303,"Balaji Agencies, Panaji",General Trade,T10,30
+CU0304,"Sunrise Traders, Panaji",General Trade,T10,30
+CU0305,"Shree Home Appliances, Panaji",General Trade,T10,30
+CU0306,"Apex Home Appliances, Panaji",General Trade,T10,60
+CU0307,"Shree Mega Store, Panaji",Modern Trade,T10,45
+CU0308,"Shree Traders, Panaji",General Trade,T10,45
+CU0309,"Prime Hospitals Trust, Panaji",Institutional,T10,30
+CU0310,"New Online Retail Pvt Ltd, Panaji",E-commerce,T10,15
+CU0311,"New & Sons, Panaji",General Trade,T10,30
+CU0312,"Royal Home Appliances, Panaji",General Trade,T10,0
+CU0313,"Unity Agencies, Panaji",General Trade,T10,45
+CU0314,"Star Home Appliances, Panaji",General Trade,T10,60
+CU0315,"Ganga Home Appliances, Panaji",General Trade,T10,60
+CU0316,"Ganesh Electricals, Panaji",General Trade,T10,45
+CU0317,"Classic & Sons, Bengaluru",General Trade,T11,45
+CU0318,"Laxmi Enterprises, Bengaluru",General Trade,T11,60
+CU0319,"Om Home Appliances, Bengaluru",General Trade,T11,0
+CU0320,"Prime Agencies, Bengaluru",General Trade,T11,15
+CU0321,"Royal Home Appliances, Bengaluru",General Trade,T11,0
+CU0322,"Krishna Enterprises, Bengaluru",General Trade,T11,60
+CU0323,"Laxmi Mega Store, Bengaluru",Modern Trade,T11,0
+CU0324,"Star Electricals, Bengaluru",General Trade,T11,0
+CU0325,"Balaji Home Appliances, Bengaluru",General Trade,T11,15
+CU0326,"Krishna Electricals, Bengaluru",General Trade,T11,30
+CU0327,"City Retail, Bengaluru",Modern Trade,T11,30
+CU0328,"Galaxy Facilities Pvt Ltd, Bengaluru",Institutional,T11,45
+CU0329,"Classic Agencies, Bengaluru",General Trade,T11,60
+CU0330,"Sai Traders, Bengaluru",General Trade,T11,45
+CU0331,"Sagar Builders, Bengaluru",Institutional,T11,0
+CU0332,"Laxmi Hotels Ltd, Bengaluru",Institutional,T11,30
+CU0333,"Apex Electronics Hub, Bengaluru",Modern Trade,T11,0
+CU0334,"Sagar Electricals, Bengaluru",General Trade,T11,15
+CU0335,"Ganga Agencies, Bengaluru",General Trade,T11,45
+CU0336,"Star Hotels Ltd, Bengaluru",Institutional,T11,45
+CU0337,"Krishna Digital World, Bengaluru",Modern Trade,T11,60
+CU0338,"Apex Traders, Bengaluru",General Trade,T11,30
+CU0339,"Prime Retail, Bengaluru",Modern Trade,T11,15
+CU0340,"Classic Home Appliances, Bengaluru",General Trade,T11,30
+CU0341,"Star & Sons, Bengaluru",General Trade,T11,30
+CU0342,"Ganesh Home Appliances, Bengaluru",General Trade,T11,45
+CU0343,"Shree Agencies, Chennai",General Trade,T12,0
+CU0344,"Sagar Retail, Chennai",Modern Trade,T12,60
+CU0345,"Shree Online Retail Pvt Ltd, Chennai",E-commerce,T12,15
+CU0346,"Classic Electricals, Chennai",General Trade,T12,30
+CU0347,"Sagar Electricals, Chennai",General Trade,T12,30
+CU0348,"Ganesh Agencies, Chennai",General Trade,T12,30
+CU0349,"Kaveri Electricals, Chennai",General Trade,T12,30
+CU0350,"Shree Hotels Ltd, Chennai",Institutional,T12,45
+CU0351,"Galaxy Facilities Pvt Ltd, Chennai",Institutional,T12,30
+CU0352,"Royal Agencies, Chennai",General Trade,T12,15
+CU0353,"Ganesh Builders, Chennai",Institutional,T12,15
+CU0354,"Balaji Traders, Chennai",General Trade,T12,60
+CU0355,"Royal Electricals, Chennai",General Trade,T12,45
+CU0356,"Ganesh Traders, Chennai",General Trade,T12,60
+CU0357,"Apex Enterprises, Chennai",General Trade,T12,30
+CU0358,"Apex Agencies, Chennai",General Trade,T12,30
+CU0359,"Sunrise Home Appliances, Chennai",General Trade,T12,15
+CU0360,"Balaji Enterprises, Chennai",General Trade,T12,30
+CU0361,"Star Mega Store, Chennai",Modern Trade,T12,30
+CU0362,"Shree Home Appliances, Chennai",General Trade,T12,15
+CU0363,"Star Agencies, Chennai",General Trade,T12,45
+CU0364,"Galaxy Enterprises, Chennai",General Trade,T12,15
+CU0365,"Kaveri Enterprises, Chennai",General Trade,T12,30
+CU0366,"Apex & Sons, Chennai",General Trade,T12,30
+CU0367,"City & Sons, Chennai",General Trade,T12,15
+CU0368,"Classic Enterprises, Chennai",General Trade,T12,60
+CU0369,"Shree Electricals, Chennai",General Trade,T12,15
+CU0370,"Star Traders, Chennai",General Trade,T12,15
+CU0371,"New Home Appliances, Chennai",General Trade,T12,0
+CU0372,"Krishna Traders, Chennai",General Trade,T12,30
+CU0373,"City Traders, Chennai",General Trade,T12,30
+CU0374,"Prime Hotels Ltd, Chennai",Institutional,T12,0
+CU0375,"Balaji Home Appliances, Chennai",General Trade,T12,30
+CU0376,"Annapurna eStore LLP, Chennai",E-commerce,T12,15
+CU0377,"New Electricals, Chennai",General Trade,T12,15
+CU0378,"Prime Electricals, Chennai",General Trade,T12,30
+CU0379,"Star eStore LLP, Hyderabad",E-commerce,T13,45
+CU0380,"Classic Online Retail Pvt Ltd, Hyderabad",E-commerce,T13,45
+CU0381,"Galaxy Electricals, Hyderabad",General Trade,T13,15
+CU0382,"Krishna & Sons, Hyderabad",General Trade,T13,30
+CU0383,"New Electricals, Hyderabad",General Trade,T13,30
+CU0384,"Classic Enterprises, Hyderabad",General Trade,T13,60
+CU0385,"Star & Sons, Hyderabad",General Trade,T13,30
+CU0386,"Star Builders, Hyderabad",Institutional,T13,15
+CU0387,"New Traders, Hyderabad",General Trade,T13,30
+CU0388,"Kaveri Hospitals Trust, Hyderabad",Institutional,T13,15
+CU0389,"Galaxy Builders, Hyderabad",Institutional,T13,15
+CU0390,"Prime Electricals, Hyderabad",General Trade,T13,60
+CU0391,"Laxmi Home Appliances, Hyderabad",General Trade,T13,30
+CU0392,"Sunrise Retail, Hyderabad",Modern Trade,T13,15
+CU0393,"City Electricals, Hyderabad",General Trade,T13,30
+CU0394,"Balaji Facilities Pvt Ltd, Hyderabad",Institutional,T13,45
+CU0395,"Apex Electricals, Hyderabad",General Trade,T13,15
+CU0396,"Classic Hospitals Trust, Hyderabad",Institutional,T13,60
+CU0397,"Sunrise Traders, Hyderabad",General Trade,T13,15
+CU0398,"Metro Traders, Hyderabad",General Trade,T13,45
+CU0399,"Star Digital World, Hyderabad",Modern Trade,T13,0
+CU0400,"Krishna Enterprises, Hyderabad",General Trade,T13,30
+CU0401,"Sunrise Infra Projects, Hyderabad",Institutional,T13,60
+CU0402,"Apex Digital World, Hyderabad",Modern Trade,T13,30
+CU0403,"Royal & Sons, Hyderabad",General Trade,T13,45
+CU0404,"Royal Traders, Kochi",General Trade,T14,15
+CU0405,"Ganesh Enterprises, Kochi",General Trade,T14,30
+CU0406,"Ganesh Traders, Kochi",General Trade,T14,30
+CU0407,"Galaxy Electronics Hub, Kochi",Modern Trade,T14,60
+CU0408,"Prime & Sons, Kochi",General Trade,T14,15
+CU0409,"Prime Electricals, Kochi",General Trade,T14,15
+CU0410,"City Electricals, Kochi",General Trade,T14,30
+CU0411,"Kaveri Traders, Kochi",General Trade,T14,45
+CU0412,"Metro Home Appliances, Kochi",General Trade,T14,30
+CU0413,"New Home Appliances, Kochi",General Trade,T14,45
+CU0414,"Laxmi & Sons, Kochi",General Trade,T14,0
+CU0415,"Star Home Appliances, Kochi",General Trade,T14,60
+CU0416,"Ganga Hospitals Trust, Kochi",Institutional,T14,30
+CU0417,"Star Agencies, Kochi",General Trade,T14,30
+CU0418,"Annapurna Home Appliances, Kochi",General Trade,T14,30
+CU0419,"Metro & Sons, Kochi",General Trade,T14,30
+CU0420,"Om Builders, Kochi",Institutional,T14,0
+CU0421,"Sagar Agencies, Kochi",General Trade,T14,15
+CU0422,"Balaji Enterprises, Kochi",General Trade,T14,45
+CU0423,"Ganga Electricals, Kochi",General Trade,T14,0
+CU0424,"Royal Agencies, Kochi",General Trade,T14,60
+CU0425,"City Traders, Kochi",General Trade,T14,15
+CU0426,"Royal Electricals, Kochi",General Trade,T14,0
+CU0427,"Royal Hotels Ltd, Kochi",Institutional,T14,0
+CU0428,"Kaveri Enterprises, Kochi",General Trade,T14,45
+CU0429,"Royal Enterprises, Kochi",General Trade,T14,0
+CU0430,"Unity & Sons, Kochi",General Trade,T14,45
+CU0431,"Om & Sons, Kochi",General Trade,T14,30
+CU0432,"Shree Traders, Kochi",General Trade,T14,30
+CU0433,"Laxmi Electronics Hub, Kochi",Modern Trade,T14,15
+CU0434,"Sunrise Electronics Hub, Kochi",Modern Trade,T14,45
+CU0435,"Shree Facilities Pvt Ltd, Kochi",Institutional,T14,30
+CU0436,"Balaji Hospitals Trust, Kochi",Institutional,T14,30
+CU0437,"Shree & Sons, Vijayawada",General Trade,T15,30
+CU0438,"Ganga Builders, Vijayawada",Institutional,T15,45
+CU0439,"Prime Hospitals Trust, Vijayawada",Institutional,T15,30
+CU0440,"Unity Traders, Vijayawada",General Trade,T15,15
+CU0441,"Star Home Appliances, Vijayawada",General Trade,T15,45
+CU0442,"Sunrise Agencies, Vijayawada",General Trade,T15,45
+CU0443,"Krishna & Sons, Vijayawada",General Trade,T15,0
+CU0444,"Sunrise Home Appliances, Vijayawada",General Trade,T15,15
+CU0445,"Kaveri Builders, Vijayawada",Institutional,T15,45
+CU0446,"Annapurna Enterprises, Vijayawada",General Trade,T15,15
+CU0447,"City Enterprises, Vijayawada",General Trade,T15,30
+CU0448,"Kaveri Home Appliances, Vijayawada",General Trade,T15,30
+CU0449,"Galaxy Agencies, Vijayawada",General Trade,T15,60
+CU0450,"Kaveri Agencies, Vijayawada",General Trade,T15,15
+CU0451,"Ganga Electricals, Vijayawada",General Trade,T15,30
+CU0452,"Sunrise Enterprises, Vijayawada",General Trade,T15,15
+CU0453,"City Electricals, Vijayawada",General Trade,T15,30
+CU0454,"Royal Retail, Vijayawada",Modern Trade,T15,0
+CU0455,"New eStore LLP, Vijayawada",E-commerce,T15,30
+CU0456,"Ganesh Builders, Vijayawada",Institutional,T15,45
+CU0457,"Star Enterprises, Vijayawada",General Trade,T15,60
+CU0458,"Ganga & Sons, Kolkata",General Trade,T16,30
+CU0459,"Sunrise Enterprises, Kolkata",General Trade,T16,15
+CU0460,"Classic Facilities Pvt Ltd, Kolkata",Institutional,T16,15
+CU0461,"Star Enterprises, Kolkata",General Trade,T16,30
+CU0462,"Om Electricals, Kolkata",General Trade,T16,15
+CU0463,"Sagar Enterprises, Kolkata",General Trade,T16,15
+CU0464,"New Builders, Kolkata",Institutional,T16,15
+CU0465,"Annapurna Enterprises, Kolkata",General Trade,T16,30
+CU0466,"Apex Traders, Kolkata",General Trade,T16,30
+CU0467,"Sunrise Electricals, Kolkata",General Trade,T16,30
+CU0468,"Kaveri Traders, Kolkata",General Trade,T16,0
+CU0469,"Annapurna & Sons, Kolkata",General Trade,T16,30
+CU0470,"Classic Builders, Kolkata",Institutional,T16,60
+CU0471,"Prime Home Appliances, Kolkata",General Trade,T16,15
+CU0472,"City Home Appliances, Kolkata",General Trade,T16,45
+CU0473,"New Enterprises, Kolkata",General Trade,T16,0
+CU0474,"Sagar Electronics Hub, Kolkata",Modern Trade,T16,30
+CU0475,"Sagar Mega Store, Kolkata",Modern Trade,T16,45
+CU0476,"City & Sons, Kolkata",General Trade,T16,15
+CU0477,"Krishna Agencies, Kolkata",General Trade,T16,0
+CU0478,"Unity Mega Store, Bhubaneswar",Modern Trade,T17,45
+CU0479,"Sunrise Enterprises, Bhubaneswar",General Trade,T17,15
+CU0480,"City Agencies, Bhubaneswar",General Trade,T17,30
+CU0481,"Om Facilities Pvt Ltd, Bhubaneswar",Institutional,T17,30
+CU0482,"Krishna Electricals, Bhubaneswar",General Trade,T17,30
+CU0483,"Kaveri Electronics Hub, Bhubaneswar",Modern Trade,T17,15
+CU0484,"Om Traders, Bhubaneswar",General Trade,T17,30
+CU0485,"Sagar Digital World, Bhubaneswar",Modern Trade,T17,45
+CU0486,"Balaji Enterprises, Bhubaneswar",General Trade,T17,45
+CU0487,"Galaxy Facilities Pvt Ltd, Bhubaneswar",Institutional,T17,30
+CU0488,"City Traders, Bhubaneswar",General Trade,T17,30
+CU0489,"Royal Electronics Hub, Bhubaneswar",Modern Trade,T17,30
+CU0490,"Annapurna Traders, Bhubaneswar",General Trade,T17,15
+CU0491,"Galaxy Home Appliances, Bhubaneswar",General Trade,T17,30
+CU0492,"Classic Home Appliances, Bhubaneswar",General Trade,T17,30
+CU0493,"New Home Appliances, Bhubaneswar",General Trade,T17,30
+CU0494,"City Enterprises, Bhubaneswar",General Trade,T17,60
+CU0495,"Om Builders, Bhubaneswar",Institutional,T17,30
+CU0496,"Prime Electricals, Bhubaneswar",General Trade,T17,45
+CU0497,"Prime & Sons, Bhubaneswar",General Trade,T17,45
+CU0498,"Sai Traders, Bhubaneswar",General Trade,T17,45
+CU0499,"Prime Agencies, Bhubaneswar",General Trade,T17,0
+CU0500,"Kaveri Enterprises, Patna",General Trade,T18,30
+CU0501,"New Home Appliances, Patna",General Trade,T18,30
+CU0502,"Metro Electricals, Patna",General Trade,T18,30
+CU0503,"Prime Home Appliances, Patna",General Trade,T18,45
+CU0504,"Sagar Traders, Patna",General Trade,T18,45
+CU0505,"Ganesh & Sons, Patna",General Trade,T18,45
+CU0506,"Metro Traders, Patna",General Trade,T18,30
+CU0507,"Prime Digital World, Patna",Modern Trade,T18,15
+CU0508,"Galaxy Home Appliances, Patna",General Trade,T18,0
+CU0509,"Kaveri & Sons, Patna",General Trade,T18,30
+CU0510,"Royal Hotels Ltd, Patna",Institutional,T18,15
+CU0511,"Ganga Agencies, Patna",General Trade,T18,30
+CU0512,"Annapurna Enterprises, Patna",General Trade,T18,15
+CU0513,"Ganga Traders, Patna",General Trade,T18,45
+CU0514,"Krishna Home Appliances, Patna",General Trade,T18,15
+CU0515,"Krishna Traders, Patna",General Trade,T18,15
+CU0516,"Royal Facilities Pvt Ltd, Patna",Institutional,T18,15
+CU0517,"Unity Home Appliances, Patna",General Trade,T18,30
+CU0518,"Metro Retail, Patna",Modern Trade,T18,30
+CU0519,"Annapurna Electricals, Patna",General Trade,T18,15
+CU0520,"Metro Electronics Hub, Patna",Modern Trade,T18,30
+CU0521,"Star Traders, Patna",General Trade,T18,30
+CU0522,"Sai eStore LLP, Guwahati",E-commerce,T19,30
+CU0523,"Kaveri Home Appliances, Guwahati",General Trade,T19,45
+CU0524,"Metro Traders, Guwahati",General Trade,T19,30
+CU0525,"Krishna Electronics Hub, Guwahati",Modern Trade,T19,30
+CU0526,"Apex Agencies, Guwahati",General Trade,T19,30
+CU0527,"Metro Agencies, Guwahati",General Trade,T19,30
+CU0528,"New Agencies, Guwahati",General Trade,T19,45
+CU0529,"Laxmi & Sons, Guwahati",General Trade,T19,15
+CU0530,"Krishna & Sons, Guwahati",General Trade,T19,15
+CU0531,"Classic Home Appliances, Guwahati",General Trade,T19,45
+CU0532,"Annapurna Hospitals Trust, Guwahati",Institutional,T19,30
+CU0533,"New Online Retail Pvt Ltd, Guwahati",E-commerce,T19,15
+CU0534,"New Electricals, Guwahati",General Trade,T19,45
+CU0535,"New & Sons, Guwahati",General Trade,T19,30
+CU0536,"Ganesh Agencies, Guwahati",General Trade,T19,15
+CU0537,"Star Electricals, Guwahati",General Trade,T19,30
+CU0538,"Shree Agencies, Guwahati",General Trade,T19,30
+CU0539,"Star Traders, Guwahati",General Trade,T19,15
+CU0540,"Om & Sons, Guwahati",General Trade,T19,15
+CU0541,"Om Traders, Guwahati",General Trade,T19,15
+CU0542,"Sagar Enterprises, Guwahati",General Trade,T19,30
+CU0543,"Classic Enterprises, Ranchi",General Trade,T20,60
+CU0544,"Sagar Traders, Ranchi",General Trade,T20,60
+CU0545,"Om & Sons, Ranchi",General Trade,T20,30
+CU0546,"Metro Traders, Ranchi",General Trade,T20,0
+CU0547,"Prime Builders, Ranchi",Institutional,T20,15
+CU0548,"City Digital World, Ranchi",Modern Trade,T20,30
+CU0549,"Annapurna Home Appliances, Ranchi",General Trade,T20,30
+CU0550,"Ganga Electricals, Ranchi",General Trade,T20,0
+CU0551,"Annapurna & Sons, Ranchi",General Trade,T20,30
+CU0552,"Balaji Home Appliances, Ranchi",General Trade,T20,15
+CU0553,"Kaveri Enterprises, Ranchi",General Trade,T20,30
+CU0554,"Sagar Enterprises, Ranchi",General Trade,T20,45
+CU0555,"Kaveri Home Appliances, Ranchi",General Trade,T20,45
+CU0556,"Sagar Agencies, Ranchi",General Trade,T20,30
+CU0557,"Sai Traders, Ranchi",General Trade,T20,0
+CU0558,"Classic & Sons, Ranchi",General Trade,T20,30
+CU0559,"City Home Appliances, Ranchi",General Trade,T20,30
+CU0560,"Galaxy Electricals, Ranchi",General Trade,T20,30
+CU0561,"Unity Agencies, Ranchi",General Trade,T20,0

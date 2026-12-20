@@ -1,0 +1,21 @@
+territory_key,territory,state,zone
+T01,Delhi,Delhi NCR,North
+T02,Lucknow,Uttar Pradesh,North
+T03,Ludhiana,Punjab,North
+T04,Jaipur,Rajasthan,North
+T05,Gurugram,Haryana,North
+T06,Mumbai,Maharashtra,West
+T07,Pune,Maharashtra,West
+T08,Ahmedabad,Gujarat,West
+T09,Indore,Madhya Pradesh,West
+T10,Panaji,Goa,West
+T11,Bengaluru,Karnataka,South
+T12,Chennai,Tamil Nadu,South
+T13,Hyderabad,Telangana,South
+T14,Kochi,Kerala,South
+T15,Vijayawada,Andhra Pradesh,South
+T16,Kolkata,West Bengal,East
+T17,Bhubaneswar,Odisha,East
+T18,Patna,Bihar,East
+T19,Guwahati,Assam,East
+T20,Ranchi,Jharkhand,East

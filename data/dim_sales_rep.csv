@@ -1,0 +1,25 @@
+rep_key,rep_name,territory_key,zone,zonal_manager,hire_date,exit_date
+R001,Aditi Menon,T01,North,Joseph Nair,2021-06-13,
+R002,Gurpreet Joshi,T02,North,Joseph Nair,2021-06-24,
+R003,Varun Chatterjee,T03,North,Joseph Nair,2020-07-25,
+R004,Manoj Patel,T04,North,Joseph Nair,2021-01-24,
+R005,Rahul Desai,T05,North,Joseph Nair,2019-03-18,
+R006,Joseph Iyer,T06,West,Pranav Reddy,2022-07-29,
+R007,Farhan Chatterjee,T07,West,Pranav Reddy,2019-07-17,
+R008,Riya Shah,T08,West,Pranav Reddy,2020-01-06,2024-01-23
+R009,Ishaan Khan,T08,West,Pranav Reddy,2024-03-17,
+R010,Pranav Menon,T09,West,Pranav Reddy,2020-05-18,
+R011,Gurpreet Desai,T10,West,Pranav Reddy,2022-01-12,
+R012,Payal Pillai,T11,South,Varun Iyer,2019-08-18,2024-03-11
+R013,Aarav Das,T11,South,Varun Iyer,2024-05-06,
+R014,Rahul Joshi,T12,South,Varun Iyer,2020-08-23,
+R015,Pranav Mishra,T13,South,Varun Iyer,2021-09-21,
+R016,Suresh Sharma,T14,South,Varun Iyer,2020-11-30,
+R017,Tarun Reddy,T15,South,Varun Iyer,2019-12-11,
+R018,Rahul Kulkarni,T16,East,Karthik Sharma,2022-10-31,2024-12-26
+R019,Gurpreet Banerjee,T16,East,Karthik Sharma,2025-01-27,
+R020,Shreya Desai,T17,East,Karthik Sharma,2022-03-29,
+R021,Imran Mishra,T18,East,Karthik Sharma,2020-07-08,
+R022,Imran Sharma,T19,East,Karthik Sharma,2019-06-07,2023-11-18
+R023,Lakshmi Rao,T19,East,Karthik Sharma,2024-01-08,
+R024,Neha Pillai,T20,East,Karthik Sharma,2019-12-03,
